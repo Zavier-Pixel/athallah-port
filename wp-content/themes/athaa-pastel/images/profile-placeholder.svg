@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Placeholder Foto Profil Athaa">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C7DFD0" />
+      <stop offset="50%" stop-color="#C9DAF0" />
+      <stop offset="100%" stop-color="#DFD4F0" />
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#583F85" />
+      <stop offset="100%" stop-color="#2B548A" />
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bgGrad)" />
+  <circle cx="320" cy="85" r="56" fill="#F5DACB" opacity="0.7" />
+  <circle cx="72" cy="310" r="44" fill="#FAF9F6" opacity="0.55" />
+
+  <!-- Bahu & Kaos -->
+  <path d="M84 400 C88 308, 136 274, 200 274 C264 274, 312 308, 316 400 Z" fill="url(#shirtGrad)" />
+  <!-- Leher -->
+  <rect x="176" y="232" width="48" height="52" rx="22" fill="#F3CBB6" />
+  <!-- Kepala -->
+  <circle cx="200" cy="176" r="68" fill="#F8D8C6" />
+  <!-- Rambut -->
+  <path d="M132 168 C132 114, 168 92, 204 94 C244 96, 268 120, 268 168 C252 146, 228 138, 198 140 C172 142, 148 150, 132 168 Z" fill="#2D3748" />
+  <!-- Kacamata & Mata -->
+  <g stroke="#2D3748" stroke-width="4" fill="none">
+    <rect x="155" y="164" width="36" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.35" />
+    <rect x="209" y="164" width="36" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.35" />
+    <line x1="191" y1="175" x2="209" y2="175" />
+  </g>
+  <circle cx="173" cy="177" r="4" fill="#2D3748" />
+  <circle cx="227" cy="177" r="4" fill="#2D3748" />
+  <!-- Senyum -->
+  <path d="M184 206 Q200 220 216 206" stroke="#8C4A27" stroke-width="4" stroke-linecap="round" fill="none" />
+</svg>
